@@ -1,0 +1,26 @@
+{
+  "name": "tailwind-css-tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "node ./node_modules/tailwindcss/lib/cli.js -i ./src/input.css -o ./build/css/style.css",
+    "watch:css": "node ./node_modules/tailwindcss/lib/cli.js -i ./src/input.css -o ./build/css/style.css --watch",
+    "postinstall": "npm run build:css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Evelyn333444/gumbo-12-tailwind-CSS-tutorial.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Evelyn333444/gumbo-12-tailwind-CSS-tutorial/issues"
+  },
+  "homepage": "https://github.com/Evelyn333444/gumbo-12-tailwind-CSS-tutorial#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.16",
+    "tailwindcss": "^3.4.19"
+  }
+}
